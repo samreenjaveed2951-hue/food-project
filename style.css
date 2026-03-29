@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body{
+    line-height: 1.4;
+    font-weight: 300;
+    font-family: "Roboto"sans-serif;
+    
+    
+
+    }
+    button{
+        padding: 10px 15px;
+        border: none;
+        transition: 0.2s ease-in-out;
+
+
+    }
+    /* Navigetion */
+    nav{
+         box-shadow:  5px 5px 5px rgba(1,1,1.o,0);
+        position: static;
+        top: 0;
+        margin-bottom: 32px;
+        background-color: white;
+        padding: 10px;
+    }
+
+
+.navigetion{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.continar{
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
+.bar-icon {
+    font-size: 32px;
+
+}
+
+
+
+/*hero section*/
+.hero{
+    display: flex;
+    gap: 100px;
+    justify-content: center;
+    align-items: center;
+}
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+.tag{
+    background-color: green;
+    padding: 5px 10px;
+    color: white;
+    align-self: flex-start;
+}
+.expolor-btn{
+    background-color: yellow;
+    align-self: flex-start;
+}
+@media (max-widh:786px){
+    .hero{
+        flex-direction: column;
+    }
+}
+.hero-image{
+    width: 90%;
+    display:flex ;
+    justify-content: center;
+}
+.hero-content{
+    gap: 10px;
+    padding: 10px;
+}
+.hero-image img{
+    width: 80%;
+
+ }  
+
+
+    
+
+.hero-content h1{
+    font-size: 32px;
+    
+}
+.features{
+    margin-top: 100px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.features{
+    display: flex;
+    gap: 20px;
+}
+.diveter{
+    border: 1px solid white;
+}
+.menu{
+    display: flex;
+}
+    
